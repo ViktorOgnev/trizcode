@@ -17,7 +17,20 @@ requires:
   - test-runner
 ---
 
-# TRIZ-Based Code Verification
+# TRIZ-Inspired Code Verification Skill
+
+## What This Artifact Is
+
+This file is a reusable skill definition for reviewing generated or modified
+code. It is meant to be applied as an instruction artifact during code
+generation, review, patch validation, or design review.
+
+If you opened this file directly from a repository, start here:
+
+1. Decide whether you are reviewing code, a patch, or a design.
+2. Choose the matching operating mode.
+3. Apply the workflow to produce structured verification output.
+4. End with an explicit integration verdict.
 
 ## Overview
 
